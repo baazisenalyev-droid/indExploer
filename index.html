@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Indonesia — Live Website</title>
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Indo<span>Travel</span></a>
+            
+            <button class="menu-toggle" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#destinations" class="nav-link">Destinations</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#footer" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="#" class="lang-select">EN</a>
+                <a href="#" class="btn btn-secondary">Book Now</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="subtitle">Explore Indonesia</span>
+                <h1 class="hero-title">Discover The Hidden Paradise Of Indonesia</h1>
+                <p class="hero-text">
+                    Experience the breathtaking views, lush tropical forests, rich cultural heritage, and pristine beaches of the world's largest archipelago.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#destinations" class="btn btn-primary">Explore Destinations</a>
+                    <a href="#" class="btn-watch" id="watchVideoBtn">
+                        <span class="play-icon">▶</span> Watch Video
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="placeholder-img hero-img">
+                    <span>Hero Main Image</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="search-section">
+        <div class="container">
+            <div class="search-widget">
+                <div class="widget-item">
+                    <label>Location</label>
+                    <div class="widget-input" id="loc-val">Bali, Indonesia</div>
+                </div>
+                <div class="widget-item">
+                    <label>Activity</label>
+                    <div class="widget-input" id="act-val">Scuba Diving</div>
+                </div>
+                <div class="widget-item">
+                    <label>Date</label>
+                    <div class="widget-input" id="date-val">12 July, 2026</div>
+                </div>
+                <button class="btn btn-primary widget-btn" id="searchBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    Search
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-title-block">
+                    <span class="subtitle">Trending Places</span>
+                    <h2 class="section-title">Popular Destinations</h2>
+                </div>
+                <div class="slider-controls">
+                    <button class="control-btn" id="prevBtn">←</button>
+                    <button class="control-btn active" id="nextBtn">→</button>
+                </div>
+            </div>
+
+            <div class="slider-wrapper">
+                <div class="destination-grid" id="destinationGrid">
+                    <div class="destination-card">
+                        <div class="placeholder-img card-img"><span>Nusa Penida</span></div>
+                        <div class="card-content">
+                            <div class="card-meta"><span class="location">Bali, Indonesia</span><span class="rating">⭐ 4.9</span></div>
+                            <h3 class="card-title">Wonderful Kelinking Beach</h3>
+                            <div class="card-footer"><p class="card-price">From <span>$120</span>/pers</p></div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="placeholder-img card-img"><span>Raja Ampat</span></div>
+                        <div class="card-content">
+                            <div class="card-meta"><span class="location">Papua, Indonesia</span><span class="rating">⭐ 5.0</span></div>
+                            <h3 class="card-title">Raja Ampat Islands</h3>
+                            <div class="card-footer"><p class="card-price">From <span>$350</span>/pers</p></div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="placeholder-img card-img"><span>Mount Bromo</span></div>
+                        <div class="card-content">
+                            <div class="card-meta"><span class="location">East Java, Indonesia</span><span class="rating">⭐ 4.8</span></div>
+                            <h3 class="card-title">Mount Bromo Sunrise</h3>
+                            <div class="card-footer"><p class="card-price">From <span>$180</span>/pers</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container about-container">
+            <div class="about-images-layout">
+                <div class="placeholder-img about-img-base"><span>Main View</span></div>
+                <div class="placeholder-img about-img-overlay"><span>Culture</span></div>
+            </div>
+            <div class="about-content">
+                <span class="subtitle">Our Story</span>
+                <h2 class="section-title">We Provide Best Tour Experience For You</h2>
+                <p class="about-text">
+                    With over 10 years of experience guiding travelers through the wonders of Indonesia, we ensure your safety, comfort, and an unforgettable immersion into local cultures.
+                </p>
+                <div class="stats-container">
+                    <div class="stat-item"><span class="stat-number">12K+</span><span class="stat-label">Happy Clients</span></div>
+                    <div class="stat-item"><span class="stat-number">500+</span><span class="stat-label">Destinations</span></div>
+                    <div class="stat-item"><span class="stat-number">150+</span><span class="stat-label">Tour Guides</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="#" class="logo">Indo<span>Travel</span></a>
+                    <p class="footer-text">Your trusted companion for exploring the magical and beautiful islands of Indonesia.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="#">About Us</a>
+                        <a href="#">Careers</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Destinations</h4>
+                        <a href="#">Bali</a>
+                        <a href="#">Sumatra</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Contact</h4>
+                        <a href="#">info@indotravel.com</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 IndoTravel. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+</body>
+</html>
